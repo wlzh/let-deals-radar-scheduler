@@ -40,7 +40,7 @@ jobs:
     environment:
       name: ${{ inputs.mode == 'auto' && format('refresh-slot-{0}h', inputs.timer_hours) || 'refresh-delay-5m' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Verify minimum server-side delay
@@ -76,7 +76,7 @@ jobs:
       contents: write
       actions: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Test continuation controller
@@ -131,7 +131,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: wlzh/let-deals-radar
           ref: main
