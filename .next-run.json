@@ -1,8 +1,8 @@
 {
-  "recorded_at": "2026-12-21T21:04:34.180860+00:00",
-  "parent_run_id": 50679625465,
-  "next_run_id": 50898715443,
-  "next_run_url": "https://github.com/wlzh/let-deals-radar-scheduler/actions/runs/50898715443",
+  "recorded_at": "2026-12-22T21:04:28.946937+00:00",
+  "parent_run_id": 50898715443,
+  "next_run_id": 51169433415,
+  "next_run_url": "https://github.com/wlzh/let-deals-radar-scheduler/actions/runs/51169433415",
   "observed_status": "pending",
   "schedule_beijing": [
     "05:00"
